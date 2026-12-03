@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 595.99.02",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+    "python": "3.12.3",
+    "torch": "2.7.1+cu128",
+    "onnxruntime": "1.22.0",
+    "tensorrt": "11.5.0.63",
+    "model": "yolo11n.pt",
+    "input": "1x3x480x640",
+    "batch": 1,
+    "loadavg_at_end": [
+      "3.69",
+      "4.02",
+      "3.88"
+    ]
+  },
+  "results": [
+    {
+      "backend": "PyTorch FP32 (ultralytics, CUDA)",
+      "device": "gpu",
+      "frames": 300,
+      "end_to_end": {
+        "mean_ms": 5.147,
+        "p50_ms": 5.05,
+        "p95_ms": 5.854,
+        "fps": 194.3
+      },
+      "inference": {
+        "mean_ms": 3.924,
+        "p50_ms": 3.83,
+        "p95_ms": 4.399,
+        "fps": 254.8
+      },
+      "agreement_vs_pytorch_fp32": 1.0
+    },
+    {
+      "backend": "PyTorch FP16 (ultralytics, CUDA)",
+      "device": "gpu",
+      "frames": 300,
+      "end_to_end": {
+        "mean_ms": 5.324,
+        "p50_ms": 5.219,
+        "p95_ms": 6.121,
+        "fps": 187.8
+      },
+      "inference": {
+        "mean_ms": 4.075,
+        "p50_ms": 3.979,
+        "p95_ms": 4.574,
+        "fps": 245.4
+      },
+      "agreement_vs_pytorch_fp32": 1.0
+    },
+    {
+      "backend": "ONNX Runtime FP32 (CUDA EP)",
+      "device": "gpu",
+      "frames": 300,
+      "end_to_end": {
+        "mean_ms": 5.391,
+        "p50_ms": 5.35,
+        "p95_ms": 5.699,
+        "fps": 185.5
+      },
+      "inference": {
+        "mean_ms": 4.675,
+        "p50_ms": 4.65,
+        "p95_ms": 4.866,
+        "fps": 213.9
+      },
+      "agreement_vs_pytorch_fp32": 1.0
+    },
+    {
+      "backend": "TensorRT FP16 engine",
+      "device": "gpu",
+      "frames": 300,
+      "end_to_end": {
+        "mean_ms": 3.152,
+        "p50_ms": 3.112,
+        "p95_ms": 3.51,
+        "fps": 317.2
+      },
+      "inference": {
+        "mean_ms": 2.386,
+        "p50_ms": 2.357,
+        "p95_ms": 2.591,
+        "fps": 419.1
+      },
+      "agreement_vs_pytorch_fp32": 1.0
+    },
+    {
+      "backend": "PyTorch FP32 (ultralytics, CPU)",
+      "device": "cpu",
+      "frames": 100,
+      "end_to_end": {
+        "mean_ms": 24.684,
+        "p50_ms": 24.352,
+        "p95_ms": 28.009,
+        "fps": 40.5
+      },
+      "inference": {
+        "mean_ms": 23.305,
+        "p50_ms": 23.011,
+        "p95_ms": 25.703,
+        "fps": 42.9
+      },
+      "agreement_vs_pytorch_fp32": 1.0
+    },
+    {
+      "backend": "ONNX Runtime FP32 (CPU EP)",
+      "device": "cpu",
+      "frames": 100,
+      "end_to_end": {
+        "mean_ms": 31.484,
+        "p50_ms": 31.433,
+        "p95_ms": 33.386,
+        "fps": 31.8
+      },
+      "inference": {
+        "mean_ms": 30.205,
+        "p50_ms": 30.109,
+        "p95_ms": 32.123,
+        "fps": 33.1
+      },
+      "agreement_vs_pytorch_fp32": 1.0
+    }
+  ]
+}

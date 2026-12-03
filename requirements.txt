@@ -1,0 +1,17 @@
+# Core (tested with Python 3.12)
+numpy<2.3
+opencv-python
+scipy
+# Detector + ByteTrack
+ultralytics
+lap
+# Edge path
+onnx
+onnxslim
+onnxruntime-gpu==1.22.0      # CUDA 12 build; use `onnxruntime` for CPU-only
+onnxconverter-common         # FP16 ONNX conversion for TensorRT >= 11
+# tensorrt-cu12              # optional, desktop TensorRT; on Jetson use the JetPack one
+# Dev
+pytest
+# torch: install the CUDA build matching your driver first, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128

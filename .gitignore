@@ -1,0 +1,18 @@
+# data / weights / build artefacts
+data/
+weights/
+*.pt
+*.onnx
+*.engine
+*.tgz
+demo/*_raw.mp4
+demo/onnx_check.mp4
+demo/demo_simple*.mp4
+runs/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+install.log
+trt_install.log

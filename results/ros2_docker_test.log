@@ -1,0 +1,24 @@
+===== node log =====
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+[INFO] [1796288071.456900076] [person_tracker]: detector: /ws/weights/yolo11n.onnx on CPUExecutionProvider
+[INFO] [1796288076.948998688] [person_tracker]: camera intrinsics received: Intrinsics(fx=535.4, fy=539.2, cx=320.1, cy=247.6, width=640, height=480)
+[INFO] [1796288081.031741167] [person_tracker]: 2 persons | FOLLOW id=1 d=1.71m head=+19.2deg err=+0.51m v=+0.31m/s w=-0.50rad/s | 20.1 FPS
+[INFO] [1796288084.455630772] [person_tracker]: 2 persons | FOLLOW id=1 d=2.16m head=+15.7deg err=+0.96m v=+0.58m/s w=-0.41rad/s | 20.8 FPS
+[INFO] [1796288087.886054557] [person_tracker]: 2 persons | FOLLOW id=1 d=2.48m head=+24.7deg err=+1.28m v=+0.60m/s w=-0.65rad/s | 25.6 FPS
+[INFO] [1796288091.521289956] [person_tracker]: 2 persons | FOLLOW id=1 d=2.48m head=+28.8deg err=+1.28m v=+0.60m/s w=-0.76rad/s | 23.5 FPS
+===== /persons/poses: messages received: 139
+===== first non-empty PoseArray =====
+poses:
+- position:
+    x: 0.5735184398013272
+    y: -0.12746941484099986
+    z: 1.3170000314712524
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+- position:
+    x: -0.6585268254145789
+    y: 0.07788437696421464

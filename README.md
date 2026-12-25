@@ -111,7 +111,7 @@ image (onnxruntime **CPU**), fed by a bag-less publisher replaying 150 TUM frame
 RealSense-style topics (rgb8 + 16UC1 mm + CameraInfo): **139 `PoseArray` messages received,
 node at ~20–26 FPS on CPU**, positions consistent with the offline run. Log: `results/ros2_docker_test.log`.
 
-## Design notes (interview talking points)
+## Design notes
 
 - **Depth robustness:** depth holes are 0 → dropped; the box is shrunk to the torso (borders are
   background); a low-percentile seed + band median rejects background leaking through arms/legs
